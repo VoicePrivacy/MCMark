@@ -2,7 +2,7 @@
 
 **[Listen to the demo](https://voiceprivacy.github.io/MCMark/)**
 
-Audio examples for *MCMark: A Robust Speech Watermarking Method via Multichannel Embedding*.
+Audio examples for *MCMark: A Robust Speech Watermarking Method via Multi-Channel Embedding*.
 Six matched utterances compare Original, AudioSeal, TimbreWatermarking, WavMark, and MCMark (30 WAV files). These samples demonstrate audio quality before attacks.
 
 ## Files and updates

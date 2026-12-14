@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Audio samples for MCMark: A Robust Speech Watermarking Method via Multichannel Embedding. Compare original speech with MCMark, AudioSeal, TimbreWatermarking and WavMark.">
+  <meta name="description" content="Audio samples for MCMark: A Robust Speech Watermarking Method via Multi-Channel Embedding. Compare original speech with MCMark, AudioSeal, TimbreWatermarking and WavMark.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://voiceprivacy.github.io/MCMark/">
   <meta property="og:url" content="https://voiceprivacy.github.io/MCMark/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="MCMark: A Robust Speech Watermarking Method via Multichannel Embedding">
+  <meta property="og:title" content="MCMark: A Robust Speech Watermarking Method via Multi-Channel Embedding">
   <meta property="og:description" content="Listen to original and watermarked LibriSpeech samples from MCMark and three baseline methods.">
-  <title>MCMark: A Robust Speech Watermarking Method via Multichannel Embedding</title>
+  <title>MCMark: A Robust Speech Watermarking Method via Multi-Channel Embedding</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/player.js" defer></script>
 </head>
@@ -18,24 +18,24 @@
 <a class="skip-link" href="#results">Skip to audio samples</a>
 <main>
   <header class="paper-header">
-    <h1>MCMark: A Robust Speech Watermarking Method<br>via Multichannel Embedding</h1>
+    <h1>MCMark: A Robust Speech Watermarking Method<br>via Multi-Channel Embedding</h1>
     <p class="authors">Shaoqi Tang<sup>1</sup>, Liping Chen<sup>1,*</sup>, Kong Aik Lee<sup>2</sup>, and Zhenhua Ling<sup>1</sup></p>
     <p class="affiliation"><sup>1</sup> University of Science and Technology of China, China</p>
     <p class="affiliation"><sup>2</sup> The Hong Kong Polytechnic University, China</p>
     <p class="contact"><a href="mailto:tangshaoqi@mail.ustc.edu.cn">tangshaoqi@mail.ustc.edu.cn</a> · <a href="mailto:lipchen@ustc.edu.cn">lipchen@ustc.edu.cn</a> · <a href="mailto:kong-aik.lee@polyu.edu.hk">kong-aik.lee@polyu.edu.hk</a> · <a href="mailto:zhling@ustc.edu.cn">zhling@ustc.edu.cn</a></p>
     <p class="corresponding"><sup>*</sup> Corresponding author</p>
     <div class="keywords" aria-label="Research topics">
-      <span class="keyword">Speech watermarking</span><span class="keyword">multichannel embedding mechanism</span><span class="keyword">robustness</span><span class="keyword">neural audio compression</span>
+      <span class="keyword">Speech watermarking</span><span class="keyword">multi-channel embedding mechanism</span><span class="keyword">robustness</span><span class="keyword">neural audio compression</span>
     </div>
   </header>
   <section aria-labelledby="abstract-title">
     <h2 id="abstract-title">Abstract</h2>
-    <p class="abstract">Neural compression and vocoder reconstruction can preserve speech content while weakening the embedded watermark signal, making it difficult for detection. To address this problem, this letter proposes MCMark, a robust speech watermarking method based on a multichannel embedding mechanism. During embedding, the watermark vector is broadcast over time and frequency to form a multichannel spectrogram representation. The detector recovers the watermark by aggregating features across time and frequency using mean pooling and channel-specific weighted pooling. Experiments on LibriSpeech show that MCMark achieves the highest overall mean detection rate across the tested conditions while maintaining comparable speech quality.</p>
+    <p class="abstract">Neural compression and vocoder reconstruction can weaken the embedded watermark signal and hinder detection. Treating the information in each time–frequency bin as a whole limits the use of correlations among bins during watermark embedding. To enlarge the watermark payload, this letter proposes MCMark, a multi-channel speech watermarking method. The watermark is embedded in spectrogram sub-representations that capture different correlations among bins. At detection, channel-specific weighted pooling is applied to softly learn the contributions of the sub-representations, and its output is combined with the mean-pooled features. Experiments on LibriSpeech show that MCMark achieves the highest overall mean detection rate across the tested conditions while maintaining comparable speech quality.</p>
   </section>
   <section aria-labelledby="architecture-title">
     <h2 id="architecture-title">Model Architecture</h2>
     <figure>
-      <a class="architecture-link" href="assets/pdf/architecture.pdf" aria-label="Open the MCMark architecture as a vector PDF"><img class="architecture" src="assets/images/architecture.png" width="2000" height="858" alt="MCMark embedder and detector. The embedder broadcasts the watermark vector over time and frequency. The detector combines three spectral views using mean pooling and channel-specific weighted pooling."></a>
+      <a class="architecture-link" href="assets/pdf/architecture.pdf" aria-label="Open the MCMark architecture as a vector PDF"><img class="architecture" src="assets/images/architecture.png" width="2000" height="858" alt="The MCMark embedder combines a broadcast message with carrier features and the speech magnitude spectrum to predict a watermark residual. The detector combines channel-specific weighted pooling and mean pooling to recover the message."></a>
       <figcaption>Fig. 1. Overall architecture of MCMark. <a class="figure-link" href="assets/pdf/architecture.pdf">View vector PDF</a></figcaption>
     </figure>
   </section>

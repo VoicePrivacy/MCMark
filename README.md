@@ -3,7 +3,7 @@
 **[Listen to the demo](https://voiceprivacy.github.io/MCMark/)**
 
 Audio examples for *MCMark: A Robust Speech Watermarking Method via Multi-Channel Embedding*.
-Six matched utterances compare Original, AudioSeal, TimbreWatermarking, WavMark, and MCMark (30 WAV files). These samples demonstrate audio quality before attacks.
+Six matched utterances compare Original, AudioSeal, TimbreWatermarking, WavMark, NeuMark, and MCMark (36 WAV files). These samples demonstrate audio quality before attacks.
 
 ## Files and updates
 
@@ -17,4 +17,4 @@ Edit these files and push to `main`; GitHub Pages publishes from the repository 
 
 Speech: [LibriSpeech test-clean](https://www.openslr.org/12), prepared by Vassil Panayotov with Daniel Povey from LibriVox recordings, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Watermarked versions were generated for this demo; TimbreWatermarking and MCMark inputs were resampled to 22.05 kHz. No attacks or separate loudness normalization were applied.
 
-Baselines: [AudioSeal](https://github.com/facebookresearch/audioseal), [TimbreWatermarking](https://github.com/TimbreWatermarking/TimbreWatermarking), and [WavMark](https://github.com/wavmark/wavmark).
+Baselines: [AudioSeal](https://github.com/facebookresearch/audioseal), [TimbreWatermarking](https://github.com/TimbreWatermarking/TimbreWatermarking), [WavMark](https://github.com/wavmark/wavmark), and [NeuMark](https://github.com/goannan/NeuMark).
